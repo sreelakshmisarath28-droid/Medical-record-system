@@ -1,0 +1,18 @@
+# Database
+*.db
+
+# Google credentials (NEVER upload these to GitHub!)
+credentials.json
+token.pickle
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Virtual environment
+venv/
+env/
