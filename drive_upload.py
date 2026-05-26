@@ -1,11 +1,11 @@
 import os
-import pickle
-from googleapiclient.discovery import build
+import pickle #  saved and load python objects
+from googleapiclient.discovery import build 
 from googleapiclient.http import MediaFileUpload
 from google_auth_oauthlib.flow import InstalledAppFlow
 from google.auth.transport.requests import Request
 
-SCOPES = ['https://www.googleapis.com/auth/drive.file']
+SCOPES = ['https://www.googleapis.com/auth/drive.file'] 
 
 def get_drive_service():
     creds = None
