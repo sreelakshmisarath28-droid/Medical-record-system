@@ -1,7 +1,6 @@
 # Database
 *.db
 
-# Google credentials (NEVER upload these to GitHub!)
 credentials.json
 token.pickle
 
